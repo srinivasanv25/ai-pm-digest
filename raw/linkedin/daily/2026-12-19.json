@@ -1,0 +1,10 @@
+{
+  "company": {
+    "name": null,
+    "url": "https://www.linkedin.com/company/mahesh-ai-pm-community/",
+    "follower_count": null
+  },
+  "posts": [],
+  "fetch_timestamp": "2026-12-19T10:05:17Z",
+  "error": "LinkedIn scrape not completed (3rd consecutive day, same root cause as 2026-12-17 and 2026-12-18): $APIFY_TOKEN and $YOUTUBE_API_KEY are not set in this environment, so the direct Apify/YouTube API path described in the task prompt is unavailable. The Composio fallback (SCRAPECREATORS_GET_LINKEDIN_COMPANY / SCRAPECREATORS_LIST_LINKEDIN_COMPANY_POSTS, an instant-account paid call at ~$0.001 per request) requires interactive user confirmation before running. This is an unattended scheduled run with no live user to answer that confirmation, so the call timed out after 60s with no answer. No LinkedIn data was fetched today. YouTube data was fetched successfully via the connected Composio YouTube toolkit."
+}
