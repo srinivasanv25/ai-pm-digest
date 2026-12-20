@@ -1,0 +1,117 @@
+{
+  "channel": {
+    "title": "Agentic AI Institute",
+    "id": "UCPnDl-FpDXdPWKVRRV5V7og",
+    "subscribers": 9340,
+    "total_videos": 278,
+    "total_views": 296409
+  },
+  "latest_15_videos": [
+    {
+      "title": "Create AI Evals from Scratch for AI PM Interviews | Mahesh Yadav",
+      "video_id": "sy6dN_zAFwY",
+      "published_date": "2026-12-16T18:48:21Z",
+      "views": 4744,
+      "likes": 61
+    },
+    {
+      "title": "Design Multi-Agent Systems as a PM with Claude (Live Session)",
+      "video_id": "RnPVLZlpHpE",
+      "published_date": "2026-12-08T18:40:57Z",
+      "views": 1921,
+      "likes": 24
+    },
+    {
+      "title": "Why a Great Model Isn't Enough: The Agent Harness Explained",
+      "video_id": "mj39AB8mmyU",
+      "published_date": "2026-12-07T17:53:27Z",
+      "views": 58,
+      "likes": 1
+    },
+    {
+      "title": "The Future of Work: Managing an Army of AI Agents",
+      "video_id": "gLU8C096naI",
+      "published_date": "2026-11-29T09:04:07Z",
+      "views": 83,
+      "likes": 3
+    },
+    {
+      "title": "Why Anthropic Built a Product Harness Instead of Just Models",
+      "video_id": "kTmLasX3Kzc",
+      "published_date": "2026-11-29T09:00:38Z",
+      "views": 76,
+      "likes": 4
+    },
+    {
+      "title": "The #1 Mistake With \"Company Brain\" AI Agents",
+      "video_id": "1lfJdWof0kY",
+      "published_date": "2026-11-29T08:57:10Z",
+      "views": 123,
+      "likes": 2
+    },
+    {
+      "title": "Build Your First Claude Agent(With Brain) Like Top 0.1% Do",
+      "video_id": "VADiPGxfBMs",
+      "published_date": "2026-11-26T16:43:54Z",
+      "views": 619,
+      "likes": 8
+    },
+    {
+      "title": "How to Build \"Second-BRAIN\" For Agents (Continuous Learning)",
+      "video_id": "w0IwDG4P9pk",
+      "published_date": "2026-11-20T17:36:47Z",
+      "views": 525,
+      "likes": 9
+    },
+    {
+      "title": "Why your AI agent made the wrong decision?",
+      "video_id": "Tb2YXVR8hFo",
+      "published_date": "2026-11-19T11:29:59Z",
+      "views": 94,
+      "likes": 3
+    },
+    {
+      "title": "The Real Reason PRDs Matter (Ex-Google PM)",
+      "video_id": "5QFkddDENZA",
+      "published_date": "2026-11-16T23:18:08Z",
+      "views": 178,
+      "likes": 4
+    },
+    {
+      "title": "AI Will Write Your PRD Anyway. PMs Should Decide How.",
+      "video_id": "CmtpxtrW3Bk",
+      "published_date": "2026-11-10T20:56:40Z",
+      "views": 349,
+      "likes": 6
+    },
+    {
+      "title": "Secure Agent Design for PMs: Attacks, Architecture and a Checklist",
+      "video_id": "GhGdYtqeVFU",
+      "published_date": "2026-11-10T19:57:27Z",
+      "views": 1586,
+      "likes": 22
+    },
+    {
+      "title": "What Happens When You Build With AI, In Their Own Words",
+      "video_id": "ASzVXFCOkb8",
+      "published_date": "2026-11-04T17:30:36Z",
+      "views": 266,
+      "likes": 2
+    },
+    {
+      "title": "The AI Pricing Mistake That Bankrupts Startups",
+      "video_id": "xVNHHiY_9LY",
+      "published_date": "2026-11-02T20:46:17Z",
+      "views": 580,
+      "likes": 7
+    },
+    {
+      "title": "The PM\u2019s Guide to AI Agent Observability - Traces, Evals, Governance",
+      "video_id": "nrjOHKNaQsY",
+      "published_date": "2026-11-02T20:09:04Z",
+      "views": 2025,
+      "likes": 19
+    }
+  ],
+  "fetch_timestamp": "2026-12-20T10:04:20Z"
+}
