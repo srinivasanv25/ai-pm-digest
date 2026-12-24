@@ -1,0 +1,12 @@
+{
+  "channel": {
+    "title": null,
+    "id": null,
+    "subscribers": null,
+    "total_videos": null,
+    "total_views": null
+  },
+  "latest_15_videos": [],
+  "fetch_timestamp": "2026-12-24T10:02:59Z",
+  "error": "YouTube fetch failed today (new failure mode, breaking the prior 5-day streak of success via this path): $YOUTUBE_API_KEY is still not set in this environment, so the direct YouTube Data API path from the task prompt was unavailable. Fell back to the connected Composio YouTube toolkit (YOUTUBE_GET_CHANNEL_STATISTICS, YOUTUBE_LIST_CHANNEL_VIDEOS) with channel ID UCPnDl-FpDXdPWKVRRV5V7og (title 'Agentic AI Institute', the same channel ID used successfully on 2026-12-17 through 2026-12-21). Both calls returned HTTP 403 'quotaExceeded' from the underlying YouTube Data API v3 (domain: youtube.quota) via Composio's connected account. No channel stats or video data were fetched today. This is a different root cause than the LinkedIn blocker (see raw/linkedin/daily/2026-12-24.json): the YouTube Data API quota behind Composio's connection has been exhausted for the day, not an auth or elicitation issue."
+}
