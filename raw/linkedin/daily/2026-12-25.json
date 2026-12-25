@@ -1,0 +1,10 @@
+{
+  "company": {
+    "name": null,
+    "url": "https://www.linkedin.com/company/mahesh-ai-pm-community/",
+    "follower_count": null
+  },
+  "posts": [],
+  "fetch_timestamp": "2026-12-25T10:06:00Z",
+  "error": "LinkedIn scrape not completed (7th consecutive day, same root cause identified on 2026-12-17 and 2026-12-20/24): $APIFY_TOKEN is not set in this environment, so the direct Apify API path from the task prompt was unavailable. Tried the Composio-connected HarvestAPI LinkedIn tools (HARVESTAPI_GET_COMPANY, HARVESTAPI_GET_COMPANY_POSTS) via Composio's instant account (cost would have been a few cents at most). Both calls required interactive 'Enhanced Controls' confirmation and timed out after 60s with no one available to answer, since this is an unattended scheduled run. This is the same account-level Composio setting flagged on every prior run ('Enhanced Controls is not supported for this session because your client does not support elicitation') that has not yet been disabled at https://dashboard.composio.dev/~/org/connect/settings. No LinkedIn data has been fetched successfully on any of the last 7 daily runs (2026-12-17 through 2026-12-25)."
+}
